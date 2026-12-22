@@ -1,0 +1,1120 @@
+{
+ "checked": "2026-12-22 17:07:38",
+ "exits": [
+  {
+   "from": "0x1cff623a8828038e7a57da40f07429705231d52d",
+   "time": "2026-12-21 16:49:36",
+   "to": "0x4cd00e387622c35bddb9b4c962c136462338bc31",
+   "tx": "0x3eff50c2a792dd7ab28f57d1fb2e8efc2ca24949891938d963c664dca6d6ea76",
+   "usdc": 333333.0
+  },
+  {
+   "from": "0x1cff623a8828038e7a57da40f07429705231d52d",
+   "time": "2026-12-21 16:50:57",
+   "to": "0x998d7c178a1f9607b47ea3a8e22426451b3ce707",
+   "tx": "0xe21cb59164b8f7393854fc734ac2115f798a32c4df78435299c241194495566c",
+   "usdc": 276919.379426
+  },
+  {
+   "from": "0x998d7c178a1f9607b47ea3a8e22426451b3ce707",
+   "time": "2026-12-21 16:50:57",
+   "to": "0xf0f516fa15b2e2c70a63804141bf28b078c09310",
+   "tx": "0xe21cb59164b8f7393854fc734ac2115f798a32c4df78435299c241194495566c",
+   "usdc": 276919.379426
+  },
+  {
+   "from": "0xf0f516fa15b2e2c70a63804141bf28b078c09310",
+   "time": "2026-12-21 16:50:57",
+   "to": "0x7130a552999c7e2cae6b38f9336e90c457abd47d",
+   "tx": "0xe21cb59164b8f7393854fc734ac2115f798a32c4df78435299c241194495566c",
+   "usdc": 276919.379426
+  },
+  {
+   "from": "0x7130a552999c7e2cae6b38f9336e90c457abd47d",
+   "time": "2026-12-21 16:50:57",
+   "to": "0xa05de8fedaf5d47a6a8726811cc5f387bef1f816",
+   "tx": "0xe21cb59164b8f7393854fc734ac2115f798a32c4df78435299c241194495566c",
+   "usdc": 242059.383346
+  },
+  {
+   "from": "0xa05de8fedaf5d47a6a8726811cc5f387bef1f816",
+   "time": "2026-12-21 16:50:57",
+   "to": "0xc2be7b94d5498b1aceb914f3a1dec4ce502d235f",
+   "tx": "0xe21cb59164b8f7393854fc734ac2115f798a32c4df78435299c241194495566c",
+   "usdc": 242059.383346
+  },
+  {
+   "from": "0xc2be7b94d5498b1aceb914f3a1dec4ce502d235f",
+   "time": "2026-12-21 16:50:57",
+   "to": "0xbeeb9eee061925cc6d2122f05a4e6536f0feb000",
+   "tx": "0xe21cb59164b8f7393854fc734ac2115f798a32c4df78435299c241194495566c",
+   "usdc": 242059.383346
+  },
+  {
+   "from": "0x7130a552999c7e2cae6b38f9336e90c457abd47d",
+   "time": "2026-12-21 16:50:57",
+   "to": "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+   "tx": "0xe21cb59164b8f7393854fc734ac2115f798a32c4df78435299c241194495566c",
+   "usdc": 1146.196671
+  },
+  {
+   "from": "0x7130a552999c7e2cae6b38f9336e90c457abd47d",
+   "time": "2026-12-21 16:50:57",
+   "to": "0x4a7af46bc8abc00048c6c7920a1488daf568366c",
+   "tx": "0xe21cb59164b8f7393854fc734ac2115f798a32c4df78435299c241194495566c",
+   "usdc": 31421.395904
+  },
+  {
+   "from": "0x7130a552999c7e2cae6b38f9336e90c457abd47d",
+   "time": "2026-12-21 16:50:57",
+   "to": "0x72ab388e2e2f6facef59e3c3fa2c4e29011c2d38",
+   "tx": "0xe21cb59164b8f7393854fc734ac2115f798a32c4df78435299c241194495566c",
+   "usdc": 2292.403505
+  }
+ ],
+ "transactions": [
+  {
+   "accounts": {
+    "0x1530c454b63a21dbfbade4d9fc1486dcc9c97db7": {
+     "deposit": 45662858.615454,
+     "gain": -30615.2694440037,
+     "withdraw": 45632243.34601
+    },
+    "0x1966eeaa606ac92db6a951fc18cf2c19d81fcfae": {
+     "deposit": 25000.0,
+     "gain": 20502.089815,
+     "withdraw": 45502.089815
+    },
+    "0x342d26bae0de1d2aa0af9eae4ee1b8f42943c11c": {
+     "deposit": 25000.0,
+     "gain": 20540.565969000003,
+     "withdraw": 45540.565969
+    },
+    "0x3bfa6f4868844905de0b1e1f0d3afaae9cb94dc6": {
+     "deposit": 25000.0,
+     "gain": 20509.085,
+     "withdraw": 45509.085
+    },
+    "0x40c365065e17c1b832fda54ce83b8aabcd3d3c69": {
+     "deposit": 25000.0,
+     "gain": 20530.071834000002,
+     "withdraw": 45530.071834
+    },
+    "0x47cafcfb6b500b6e3b20793627fdebd745ddde90": {
+     "deposit": 25000.0,
+     "gain": 20523.076009999997,
+     "withdraw": 45523.07601
+    },
+    "0x484fa246616ed610df2d4cc2b788ba56110dbce8": {
+     "deposit": 66555702.0,
+     "gain": 20847.43795300275,
+     "withdraw": 66576549.437953
+    },
+    "0x5812bc10e25c1f2a4871f0ab482b0100bb14ab47": {
+     "deposit": 25000.0,
+     "gain": 20498.592301999997,
+     "withdraw": 45498.592302
+    },
+    "0x6862328c8ede6c9b80db437f80a91269d96eddc1": {
+     "deposit": 25000.0,
+     "gain": 20537.067871,
+     "withdraw": 45537.067871
+    },
+    "0x86fed48060e2b9b941d00e8d4e034552a17dccf3": {
+     "deposit": 25000.0,
+     "gain": 20516.080398,
+     "withdraw": 45516.080398
+    },
+    "0x9373f3e5af11c284b2a8216a7e75ffe00bf658cc": {
+     "deposit": 25000.0,
+     "gain": 20544.064121000003,
+     "withdraw": 45544.064121
+    },
+    "0xa5f32af0c80e23b3489895c825e1c6243b88381f": {
+     "deposit": 25000.0,
+     "gain": 20512.582672999997,
+     "withdraw": 45512.582673
+    },
+    "0xaae7d07dfb655fac6f71f40d31bedf64c0ca2010": {
+     "deposit": 12000.0,
+     "gain": -12000.0,
+     "withdraw": 0
+    },
+    "0xab600daeb801ce3c20b9e0933be6eae29d6315b4": {
+     "deposit": 25000.0,
+     "gain": 20495.094843,
+     "withdraw": 45495.094843
+    },
+    "0xb4c4d52a3aff75b80b23f0d1da52c938d3329534": {
+     "deposit": 25000.0,
+     "gain": 20526.573895,
+     "withdraw": 45526.573895
+    },
+    "0xb6f3ff9d9635f8a4591257cdc1b1932c94e3d1e9": {
+     "deposit": 25000.0,
+     "gain": 20533.569826,
+     "withdraw": 45533.569826
+    },
+    "0xd52038d22f89cc11986db76442dc14b95fe93145": {
+     "deposit": 25000.0,
+     "gain": 20547.562326,
+     "withdraw": 45547.562326
+    },
+    "0xe26410e79842f34000b73f9740367bcc80710a1a": {
+     "deposit": 25000.0,
+     "gain": 20519.578177000003,
+     "withdraw": 45519.578177
+    },
+    "0xecd808237e2e90da0179ecf9a9086ff3dfd0e534": {
+     "deposit": 25000.0,
+     "gain": 20505.587380999998,
+     "withdraw": 45505.587381
+    },
+    "0xfbbd1841071dcb0b6ffdfdd32f7471e5db05b896": {
+     "deposit": 25000.0,
+     "gain": 2329.3999079999994,
+     "withdraw": 27329.399908
+    }
+   },
+   "block": 73405936,
+   "contract": "0x14d5f0ced0bc40265eda6e2b5153bb6e34402798",
+   "flash_loans_usdc": [
+    116546952.0
+   ],
+   "net_usdc": {
+    "0x1cff623a8828038e7a57da40f07429705231d52d": 308902.810858,
+    "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460": -308902.810858
+   },
+   "sender": "0x1cff623a8828038e7a57da40f07429705231d52d",
+   "time": "2026-12-21 16:46:02",
+   "trades": [
+    {
+     "account": "0xaae7d07dfb655fac6f71f40d31bedf64c0ca2010",
+     "amm_price_after": 46353.997156188794,
+     "avg_price": 45909.81110338962,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 133.26285501670284,
+     "size": 0.002902709721819434
+    },
+    {
+     "account": "0xaae7d07dfb655fac6f71f40d31bedf64c0ca2010",
+     "amm_price_after": 47257.27271052751,
+     "avg_price": 46803.45590694164,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 134.84474796115663,
+     "size": 0.002881085282019894
+    },
+    {
+     "account": "0xaae7d07dfb655fac6f71f40d31bedf64c0ca2010",
+     "amm_price_after": 47784.72400484837,
+     "avg_price": 47520.266557484814,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 78.14461414402533,
+     "size": 0.001644448144024919
+    },
+    {
+     "account": "0xaae7d07dfb655fac6f71f40d31bedf64c0ca2010",
+     "amm_price_after": 48048.25084529013,
+     "avg_price": 47916.30625953874,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 38.8812817467914,
+     "size": 0.000811441548440543
+    },
+    {
+     "account": "0x484fa246616ed610df2d4cc2b788ba56110dbce8",
+     "amm_price_after": 47238.224040586014,
+     "avg_price": 47641.51590984581,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 583815439.0762901,
+     "size": -12254.342203994318
+    },
+    {
+     "account": "0x1530c454b63a21dbfbade4d9fc1486dcc9c97db7",
+     "amm_price_after": 46613.014666894815,
+     "avg_price": 46924.57810190624,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 454041738.4087277,
+     "size": -9675.989785623302
+    },
+    {
+     "account": "0xd52038d22f89cc11986db76442dc14b95fe93145",
+     "amm_price_after": 46612.54158286447,
+     "avg_price": 46612.77812427946,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344713.8149555913,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0x9373f3e5af11c284b2a8216a7e75ffe00bf658cc",
+     "amm_price_after": 46612.06850603621,
+     "avg_price": 46612.30504385017,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344710.31640077167,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0x342d26bae0de1d2aa0af9eae4ee1b8f42943c11c",
+     "amm_price_after": 46611.59543640989,
+     "avg_price": 46611.83197062289,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344706.8178992128,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0x6862328c8ede6c9b80db437f80a91269d96eddc1",
+     "amm_price_after": 46611.12237398537,
+     "avg_price": 46611.35890459748,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344703.31945091375,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0xb6f3ff9d9635f8a4591257cdc1b1932c94e3d1e9",
+     "amm_price_after": 46610.64931876249,
+     "avg_price": 46610.885845773795,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344699.82105587336,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0x40c365065e17c1b832fda54ce83b8aabcd3d3c69",
+     "amm_price_after": 46610.17627074112,
+     "avg_price": 46610.412794151685,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344696.32271409046,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0xb4c4d52a3aff75b80b23f0d1da52c938d3329534",
+     "amm_price_after": 46609.703229921106,
+     "avg_price": 46609.939749731006,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344692.8244255641,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0x47cafcfb6b500b6e3b20793627fdebd745ddde90",
+     "amm_price_after": 46609.2301963023,
+     "avg_price": 46609.46671251161,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344689.32619029307,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0xe26410e79842f34000b73f9740367bcc80710a1a",
+     "amm_price_after": 46608.757169884564,
+     "avg_price": 46608.993682493354,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344685.8280082764,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0x86fed48060e2b9b941d00e8d4e034552a17dccf3",
+     "amm_price_after": 46608.28415066774,
+     "avg_price": 46608.52065967609,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344682.32987951295,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0xa5f32af0c80e23b3489895c825e1c6243b88381f",
+     "amm_price_after": 46607.811138651705,
+     "avg_price": 46608.04764405967,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344678.83180400165,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0x3bfa6f4868844905de0b1e1f0d3afaae9cb94dc6",
+     "amm_price_after": 46607.338133836296,
+     "avg_price": 46607.57463564395,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344675.33378174144,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0xecd808237e2e90da0179ecf9a9086ff3dfd0e534",
+     "amm_price_after": 46606.86513622134,
+     "avg_price": 46607.101634428785,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344671.83581273124,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0x1966eeaa606ac92db6a951fc18cf2c19d81fcfae",
+     "amm_price_after": 46606.39214580675,
+     "avg_price": 46606.62864041403,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344668.3378969699,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0x5812bc10e25c1f2a4871f0ab482b0100bb14ab47",
+     "amm_price_after": 46605.91916259233,
+     "avg_price": 46606.15565359953,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344664.84003445646,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0xab600daeb801ce3c20b9e0933be6eae29d6315b4",
+     "amm_price_after": 46605.44618657795,
+     "avg_price": 46605.682673985146,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344661.3422251898,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0xfbbd1841071dcb0b6ffdfdd32f7471e5db05b896",
+     "amm_price_after": 46604.97321776348,
+     "avg_price": 46605.20970157073,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 344657.8444691688,
+     "size": -7.3952643207944355
+    },
+    {
+     "account": "0xaae7d07dfb655fac6f71f40d31bedf64c0ca2010",
+     "amm_price_after": 43812.11365640646,
+     "avg_price": 45186.97139187835,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 424.2759837465078,
+     "size": -0.009389343226104432
+    },
+    {
+     "account": "0x484fa246616ed610df2d4cc2b788ba56110dbce8",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.25860488578,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 537049716.1228169,
+     "size": 12254.342203994318
+    },
+    {
+     "account": "0x1530c454b63a21dbfbade4d9fc1486dcc9c97db7",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 424052754.61341476,
+     "size": 9675.989785623302
+    },
+    {
+     "account": "0xd52038d22f89cc11986db76442dc14b95fe93145",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0x9373f3e5af11c284b2a8216a7e75ffe00bf658cc",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0x342d26bae0de1d2aa0af9eae4ee1b8f42943c11c",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0x6862328c8ede6c9b80db437f80a91269d96eddc1",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0xb6f3ff9d9635f8a4591257cdc1b1932c94e3d1e9",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0x40c365065e17c1b832fda54ce83b8aabcd3d3c69",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0xb4c4d52a3aff75b80b23f0d1da52c938d3329534",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0x47cafcfb6b500b6e3b20793627fdebd745ddde90",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0xe26410e79842f34000b73f9740367bcc80710a1a",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0x86fed48060e2b9b941d00e8d4e034552a17dccf3",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0xa5f32af0c80e23b3489895c825e1c6243b88381f",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0x3bfa6f4868844905de0b1e1f0d3afaae9cb94dc6",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0xecd808237e2e90da0179ecf9a9086ff3dfd0e534",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0x1966eeaa606ac92db6a951fc18cf2c19d81fcfae",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0x5812bc10e25c1f2a4871f0ab482b0100bb14ab47",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0xab600daeb801ce3c20b9e0933be6eae29d6315b4",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0xfbbd1841071dcb0b6ffdfdd32f7471e5db05b896",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 324099.37131048477,
+     "size": 7.3952643207944355
+    },
+    {
+     "account": "0xaae7d07dfb655fac6f71f40d31bedf64c0ca2010",
+     "amm_price_after": 43825.2586049106,
+     "avg_price": 43825.2586049106,
+     "instrument": "0xec6c44e704eb1932ec5fe1e4aba58db6fee71460",
+     "mark_price": 45160.674339619734,
+     "notional": 50.384082375810635,
+     "size": 0.001149658529799642
+    }
+   ],
+   "tx": "0xf489ddbfb77b787671ed698a72f978b278bf355f3929c14bbf8cf93e9711055a"
+  },
+  {
+   "accounts": {
+    "0x0d643b5c91370c5b57534aa864402f1002036de9": {
+     "deposit": 25000.0,
+     "gain": 21174.681254000003,
+     "withdraw": 46174.681254
+    },
+    "0x0da0913c1a4a298439cf84ebe569ca95c887274a": {
+     "deposit": 25000.0,
+     "gain": 21194.599674999998,
+     "withdraw": 46194.599675
+    },
+    "0x15df90f2d45960f44611d965e43c1a5c5acc14e2": {
+     "deposit": 25000.0,
+     "gain": 21177.171152000003,
+     "withdraw": 46177.171152
+    },
+    "0x3028b9c5ec082eedc3de8712706d8fcb2a8abdf1": {
+     "deposit": 92535437.0,
+     "gain": 24999.0,
+     "withdraw": 92560436.0
+    },
+    "0x31bbae24597b463593d05fba2c34dafc4f8a95d6": {
+     "deposit": 25000.0,
+     "gain": 21182.150866999997,
+     "withdraw": 46182.150867
+    },
+    "0x406f629869c8aab274b72fcf1b00d0e51fb24337": {
+     "deposit": 25000.0,
+     "gain": 21154.761083999998,
+     "withdraw": 46154.761084
+    },
+    "0x4bc9d67124c19d08f5d01513d784258b26a239b8": {
+     "deposit": 25000.0,
+     "gain": 21189.620234,
+     "withdraw": 46189.620234
+    },
+    "0x6584f07097b521800195223228878527e9cf577a": {
+     "deposit": 25000.0,
+     "gain": 21152.270940000002,
+     "withdraw": 46152.27094
+    },
+    "0x6cd6b4e77389ef4fcdbf5b72ff19a7624f469e55": {
+     "deposit": 25000.0,
+     "gain": 21167.211395,
+     "withdraw": 46167.211395
+    },
+    "0x74746864a594a1cbf89cfab19a4a9ad5829a7202": {
+     "deposit": 25000.0,
+     "gain": 21187.130471999997,
+     "withdraw": 46187.130472
+    },
+    "0x78de813b1eef62ed6610f7cad976473cdc119822": {
+     "deposit": 25000.0,
+     "gain": 21172.191328,
+     "withdraw": 46172.191328
+    },
+    "0x7b9e2c5eea50c24065aed3a8e4d1f14d7291566d": {
+     "deposit": 25000.0,
+     "gain": 21179.661023,
+     "withdraw": 46179.661023
+    },
+    "0x81253aa220d29597a5519634d66b8ca5b9877b59": {
+     "deposit": 69782671.362931,
+     "gain": -69771.27811399102,
+     "withdraw": 69712900.084817
+    },
+    "0x9b1add552bde221896cbbdc53d4d08fa901b5efb": {
+     "deposit": 25000.0,
+     "gain": 21162.231353000003,
+     "withdraw": 46162.231353
+    },
+    "0x9df637e21c2898811edaf9ee9a47f9a3b7cb7f1b": {
+     "deposit": 25000.0,
+     "gain": 21164.721387999998,
+     "withdraw": 46164.721388
+    },
+    "0xa114de811c864c7b11f5c346de4c07c272e38aeb": {
+     "deposit": 25000.0,
+     "gain": 21159.741289999998,
+     "withdraw": 46159.74129
+    },
+    "0xb08631c7a45e5726d085044b79bc3547014ced9d": {
+     "deposit": 25000.0,
+     "gain": 21157.251201,
+     "withdraw": 46157.251201
+    },
+    "0xceeecbc18174a9054ebd76b4d83d384036a8a708": {
+     "deposit": 25000.0,
+     "gain": 21184.640682999998,
+     "withdraw": 46184.640683
+    },
+    "0xd20d0f15cb5b67af2b6c9583b3382541c9162c11": {
+     "deposit": 25000.0,
+     "gain": 21169.701374999997,
+     "withdraw": 46169.701375
+    },
+    "0xe8eabc9625a8c8678f9998d2de08ccb25079567b": {
+     "deposit": 25000.0,
+     "gain": 21192.109967999997,
+     "withdraw": 46192.109968
+    },
+    "0xec2213ed9a51eea4505f94328257639e849a1f32": {
+     "deposit": 35000.0,
+     "gain": -35000.0,
+     "withdraw": 0
+    }
+   },
+   "block": 73405939,
+   "contract": "0x14d5f0ced0bc40265eda6e2b5153bb6e34402798",
+   "flash_loans_usdc": [
+    168377478.0
+   ],
+   "net_usdc": {
+    "0x04d72fb4803b4e02f14971e5bd092375eb330749": -306352.969709,
+    "0x1cff623a8828038e7a57da40f07429705231d52d": 301349.568568,
+    "0x208b443983d8bcc8578e9d86db23fba547071270": 5003.401141
+   },
+   "sender": "0x1cff623a8828038e7a57da40f07429705231d52d",
+   "time": "2026-12-21 16:46:03",
+   "trades": [
+    {
+     "account": "0xec2213ed9a51eea4505f94328257639e849a1f32",
+     "amm_price_after": 1454.8176921660738,
+     "avg_price": 1471.8391586305015,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 1135.6882779778566,
+     "size": -0.7716116746306557
+    },
+    {
+     "account": "0xec2213ed9a51eea4505f94328257639e849a1f32",
+     "amm_price_after": 1421.1718321661747,
+     "avg_price": 1437.896354068479,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 1129.007619014463,
+     "size": -0.7851801110837887
+    },
+    {
+     "account": "0xec2213ed9a51eea4505f94328257639e849a1f32",
+     "amm_price_after": 1402.3963194698351,
+     "avg_price": 1411.752863203771,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 635.8380696281376,
+     "size": -0.4503890774375298
+    },
+    {
+     "account": "0xec2213ed9a51eea4505f94328257639e849a1f32",
+     "amm_price_after": 1393.0321373687943,
+     "avg_price": 1397.7063863162373,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 318.71149517023724,
+     "size": -0.2280246397172341
+    },
+    {
+     "account": "0x3028b9c5ec082eedc3de8712706d8fcb2a8abdf1",
+     "amm_price_after": 1415.8212492561438,
+     "avg_price": 1404.3804687418017,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 746243946.3713868,
+     "size": 531368.7871492219
+    },
+    {
+     "account": "0x81253aa220d29597a5519634d66b8ca5b9877b59",
+     "amm_price_after": 1435.8392733094934,
+     "avg_price": 1425.7951303283653,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 650562989.3557795,
+     "size": 456280.83272100444
+    },
+    {
+     "account": "0x0da0913c1a4a298439cf84ebe569ca95c887274a",
+     "amm_price_after": 1435.8497791810062,
+     "avg_price": 1435.844526235641,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340234.0392731143,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0xe8eabc9625a8c8678f9998d2de08ccb25079567b",
+     "amm_price_after": 1435.860285167825,
+     "avg_price": 1435.8550321648067,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340236.5287311656,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x4bc9d67124c19d08f5d01513d784258b26a239b8",
+     "amm_price_after": 1435.8707912699513,
+     "avg_price": 1435.865538209279,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340239.01821653976,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x74746864a594a1cbf89cfab19a4a9ad5829a7202",
+     "amm_price_after": 1435.8812974873867,
+     "avg_price": 1435.8760443690596,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340241.507729237,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0xceeecbc18174a9054ebd76b4d83d384036a8a708",
+     "amm_price_after": 1435.8918038201327,
+     "avg_price": 1435.8865506441505,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340243.9972692579,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x31bbae24597b463593d05fba2c34dafc4f8a95d6",
+     "amm_price_after": 1435.9023102681915,
+     "avg_price": 1435.8970570345527,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340246.48683660274,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x7b9e2c5eea50c24065aed3a8e4d1f14d7291566d",
+     "amm_price_after": 1435.912816831565,
+     "avg_price": 1435.9075635402685,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340248.976431272,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x15df90f2d45960f44611d965e43c1a5c5acc14e2",
+     "amm_price_after": 1435.9233235102538,
+     "avg_price": 1435.9180701612995,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340251.4660532659,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x0d643b5c91370c5b57534aa864402f1002036de9",
+     "amm_price_after": 1435.9338303042605,
+     "avg_price": 1435.928576897647,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340253.95570258505,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x78de813b1eef62ed6610f7cad976473cdc119822",
+     "amm_price_after": 1435.944337213586,
+     "avg_price": 1435.939083749313,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340256.44537922984,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0xd20d0f15cb5b67af2b6c9583b3382541c9162c11",
+     "amm_price_after": 1435.9548442382331,
+     "avg_price": 1435.9495907162993,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340258.9350832005,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x6cd6b4e77389ef4fcdbf5b72ff19a7624f469e55",
+     "amm_price_after": 1435.9653513782027,
+     "avg_price": 1435.9600977986074,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340261.42481449747,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x9df637e21c2898811edaf9ee9a47f9a3b7cb7f1b",
+     "amm_price_after": 1435.9758586334965,
+     "avg_price": 1435.9706049962392,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340263.91457312135,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x9b1add552bde221896cbbdc53d4d08fa901b5efb",
+     "amm_price_after": 1435.986366004117,
+     "avg_price": 1435.981112309196,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340266.4043590723,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0xa114de811c864c7b11f5c346de4c07c272e38aeb",
+     "amm_price_after": 1435.9968734900642,
+     "avg_price": 1435.9916197374798,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340268.8941723509,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0xb08631c7a45e5726d085044b79bc3547014ced9d",
+     "amm_price_after": 1436.0073810913418,
+     "avg_price": 1436.002127281092,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340271.38401295734,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x406f629869c8aab274b72fcf1b00d0e51fb24337",
+     "amm_price_after": 1436.01788880795,
+     "avg_price": 1436.0126349400348,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340273.87388089224,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0x6584f07097b521800195223228878527e9cf577a",
+     "amm_price_after": 1436.028396639891,
+     "avg_price": 1436.0231427143094,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 340276.3637761559,
+     "size": 236.95743728264722
+    },
+    {
+     "account": "0xec2213ed9a51eea4505f94328257639e849a1f32",
+     "amm_price_after": 1526.1957488963417,
+     "avg_price": 1480.4257611397577,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 2981.5502499690147,
+     "size": 2.0139816046389005
+    },
+    {
+     "account": "0x3028b9c5ec082eedc3de8712706d8fcb2a8abdf1",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.585423193321,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 810648476.0147674,
+     "size": -531368.7871492219
+    },
+    {
+     "account": "0x81253aa220d29597a5519634d66b8ca5b9877b59",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 696095387.2782606,
+     "size": -456280.83272100444
+    },
+    {
+     "account": "0x0da0913c1a4a298439cf84ebe569ca95c887274a",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0xe8eabc9625a8c8678f9998d2de08ccb25079567b",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x4bc9d67124c19d08f5d01513d784258b26a239b8",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x74746864a594a1cbf89cfab19a4a9ad5829a7202",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0xceeecbc18174a9054ebd76b4d83d384036a8a708",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x31bbae24597b463593d05fba2c34dafc4f8a95d6",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x7b9e2c5eea50c24065aed3a8e4d1f14d7291566d",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x15df90f2d45960f44611d965e43c1a5c5acc14e2",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x0d643b5c91370c5b57534aa864402f1002036de9",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x78de813b1eef62ed6610f7cad976473cdc119822",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0xd20d0f15cb5b67af2b6c9583b3382541c9162c11",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x6cd6b4e77389ef4fcdbf5b72ff19a7624f469e55",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x9df637e21c2898811edaf9ee9a47f9a3b7cb7f1b",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x9b1add552bde221896cbbdc53d4d08fa901b5efb",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0xa114de811c864c7b11f5c346de4c07c272e38aeb",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0xb08631c7a45e5726d085044b79bc3547014ced9d",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x406f629869c8aab274b72fcf1b00d0e51fb24337",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    },
+    {
+     "account": "0x6584f07097b521800195223228878527e9cf577a",
+     "amm_price_after": 1525.5854231858393,
+     "avg_price": 1525.5854231858393,
+     "instrument": "0x04d72fb4803b4e02f14971e5bd092375eb330749",
+     "mark_price": 1481.9951890124212,
+     "notional": 361498.81223387935,
+     "size": -236.95743728264722
+    }
+   ],
+   "tx": "0x1a29b79b716a692d4fd9758a6f01dc88395ad95059f4ea2d27f643c6f645f894"
+  }
+ ]
+}
